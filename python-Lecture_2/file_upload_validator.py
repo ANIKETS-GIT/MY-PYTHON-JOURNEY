@@ -5,6 +5,7 @@
                                # if valid, the name has no spaces (count)
                                # if no spaces, the length is at least 5 (len)
 
+
 file = input("enter your file name: ")
 
 if (file.endswith(("pdf","jpg","png"))):
@@ -22,6 +23,7 @@ if (file.endswith(("pdf","jpg","png"))):
 
 else:
     print("rejected: invalid file type")
+
 
 
 
